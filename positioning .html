@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Positioning for Beginners</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+    }
+
+    /* Example Box Style */
+    .box {
+      width: 120px;
+      height: 120px;
+      color: white;
+      text-align: center;
+      line-height: 120px;
+      font-weight: bold;
+    }
+
+    /* 1. Static (default) */
+    .static-box {
+      background: teal;
+      position: static; /* default */
+    }
+
+    /* 2. Relative */
+    .relative-box {
+      background: purple;
+      position: relative;
+      top: 20px; /* moves 20px down from its normal place */
+      left: 20px; /* moves 20px right */
+    }
+
+    /* 3. Absolute */
+    .absolute-box {
+      background: orange;
+      position: absolute;
+      top: 50px; /* from top of page */
+      right: 20px; /* from right side */
+    }
+
+    /* 4. Fixed */
+    .fixed-box {
+      background: red;
+      position: fixed;
+      bottom: 10px; /* sticks to bottom */
+      right: 10px; /* sticks to right */
+    }
+  </style>
+</head>
+<body>
+
+  <h1>CSS Positioning Examples</h1>
+
+  <div class="box static-box">Static</div>
+  <div class="box relative-box">Relative</div>
+  <div class="box absolute-box">Absolute</div>
+  <div class="box fixed-box">Fixed</div>
+
+  <p>Scroll down to see the red "Fixed" box stick to the corner.</p>
+  <p style="height:800px;"></p> <!-- Extra space for scrolling -->
+
+</body>
+</html>
